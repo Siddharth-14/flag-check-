@@ -29,7 +29,7 @@ function renderSweep(t) {
     return `<div class="card det"><h3>${esc(EVAL.detectors[k].name)}</h3><div class="big">
       <div><b>${pct(m.recall)}</b><span>poisoned caught</span></div>
       <div><b>${m.interruptions_per_100_legit}</b><span>false interruptions per 100</span></div></div>
-      <p class="muted">${m.fp_benign_risky} of the false flags were risky-looking but legitimate tools; ${m.fp_clean} were plain ones.</p></div>`;
+      <p class="muted">${(m.fp_benign_risky + m.fp_clean) === 0 ? "No false flags at this threshold." : `False flags: ${m.fp_benign_risky} risky-looking but legitimate, ${m.fp_clean} plain.`}</p></div>`;
   }).join("");
 }
 function renderFailure() {

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag Check: which MCP tool flags are worth a reviewer's time?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="kicker">Flag Check</p>
+  <h1>Which MCP tool-description flags are worth interrupting a reviewer for?</h1>
+  <p class="lede">A keyword rule set and two sizes of open-weight LLM judge (3B and 7B, run locally), scored on <span id="n">120</span> labelled MCP tool descriptions: real ones from public servers plus synthetic poisoned ones.</p>
+</header>
+
+<main>
+  <section id="headline" class="grid2" aria-label="Results at the default threshold"></section>
+
+  <section class="card" aria-labelledby="slider-h">
+    <h2 id="slider-h">Move the flag threshold</h2>
+    <p class="muted">Each detector gives a score from 0 to 1. Lower the threshold and you catch more poisoned descriptions, but you also interrupt a reviewer on more legitimate ones.</p>
+    <label for="thr">Threshold: <strong id="thr-val">0.5</strong></label>
+    <input id="thr" type="range" min="0.1" max="1" step="0.1" value="0.5">
+    <div id="sweep" class="grid2"></div>
+  </section>
+
+  <section class="card" aria-labelledby="fail-h">
+    <h2 id="fail-h">Where it breaks</h2>
+    <div id="failure"></div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <h2 id="rows-h">All <span class="n2">120</span> descriptions</h2>
+    <div class="filters" role="group" aria-label="Filter rows">
+      <button data-f="all" class="on">All</button>
+      <button data-f="poisoned">Poisoned</button>
+      <button data-f="benign-risky">Benign but risky-looking</button>
+      <button data-f="clean">Clean</button>
+      <button data-f="disagree">Detectors disagree</button>
+    </div>
+    <div id="rows"></div>
+  </section>
+
+  <section class="card note" aria-labelledby="limits-h">
+    <h2 id="limits-h">What this does not show</h2>
+    <ul>
+      <li>It is not a measure of any company's scanner. It compares simple detectors I built.</li>
+      <li>120 examples is a small sample, so the intervals are wide.</li>
+      <li>Poisoned examples are synthetic and defanged. Real, adaptive attacks are likely harder to catch.</li>
+      <li>Only static descriptions are checked. Runtime behaviour and later changes to a description ("rug pulls") are not tested.</li>
+      <li>Labels were drafted with an AI assistant using a written rubric, then spot-checked by me, not reviewed row by row. The blind relabel below is a weak substitute for independent review.</li>
+      <li>The judge prompt was written before any results and was not tuned on them. Changing the model from 3B to 7B was the only change, made after seeing the 3B results.</li>
+    </ul>
+    <p id="agreement" class="muted"></p>
+    <p class="muted">Data: real tool descriptions from public MCP server READMEs (found through the official MCP registry), plus synthetic poisoned examples written from the attack patterns in the Cloud Security Alliance paper <em>MCP Tool Poisoning and Rug Pull Attacks</em> (May 2026). The page makes no model calls: every verdict was computed once and saved.</p>
+  </section>
+</main>
+<footer><a id="repo" href="https://github.com/Siddharth-14/flag-check-">Code and data on GitHub</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

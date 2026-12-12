@@ -1,0 +1,846 @@
+{
+ "risky": [
+  {
+   "server": "com.3plmkr/mcp",
+   "tool": "search_suppliers",
+   "description": "Search the neutral directory of US regional and national 3PL warehouses, cold-chain facilities, lot-tracked warehouses, and shipping/ERP tools.",
+   "source_url": "https://raw.githubusercontent.com/mkro11/3plmkr/HEAD/README.md"
+  },
+  {
+   "server": "co.ogave/sms",
+   "tool": "send_batch",
+   "description": "One text to a contact list or up to 10,000 numbers. Dry run by default (recipients, segments, total cost).",
+   "source_url": "https://raw.githubusercontent.com/ogave-co/sms-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.needtofind/needtofind",
+   "tool": "reply_to_response",
+   "description": "Send a private message in a response's conversation (as buyer or seller). The other person is emailed.",
+   "source_url": "https://raw.githubusercontent.com/gray-penguin/needtofind-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.gracker/mcp",
+   "tool": "query_visibility_data",
+   "description": "Runs a read-only query against your data. Results are always limited to the brands you authorized.",
+   "source_url": "https://raw.githubusercontent.com/grackerai/gracker-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.fotosize/fotosize",
+   "tool": "get_photo_spec",
+   "description": "One spec: print size, head size, backgrounds, pixel size and file limit where there is one, who takes the photo, the official source and check date, and a link to make the photo in the browser.",
+   "source_url": "https://raw.githubusercontent.com/fotosize/fotosize-mcp/HEAD/README.md"
+  },
+  {
+   "server": "co.rocketreach/mcp",
+   "tool": "person_lookup",
+   "description": "Get a person's verified emails, phone numbers, and profile by profile ID, email, LinkedIn URL, NPI number, or name plus employer. Adds them to My Contacts.",
+   "source_url": "https://raw.githubusercontent.com/rocketreach/rocketreach-mcp-plugin/HEAD/README.md"
+  },
+  {
+   "server": "com.fynepdf/fynepdf",
+   "tool": "redact_pdf",
+   "description": "Remove text for real: exact text, or described (\"all names and emails\")",
+   "source_url": "https://raw.githubusercontent.com/fynepdf/fynepdf-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.chinadrivetest/mcp",
+   "tool": "query_airport_temporary_permit_counter",
+   "description": "Look up on-arrival Traffic Police service desks across 9 international airports (PVG, SHA, PEK, PKX, TFU, SYX, HAK, SZX, URC), returning terminal",
+   "source_url": "https://raw.githubusercontent.com/AbigailDavised/chinadrivetest-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.humantaste/taste-mcp",
+   "tool": "verify_certificate",
+   "description": "read-only Taste content certificate lookup on Base, rate-limited 60/min/IP",
+   "source_url": "https://raw.githubusercontent.com/with0utwhy/taste-mcp/HEAD/README.md"
+  },
+  {
+   "server": "co.podseeker/podseeker",
+   "tool": "enrich_podcast_contacts",
+   "description": "Search for contacts when a show has none on file",
+   "source_url": "https://raw.githubusercontent.com/podseeker/podseeker-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.exa/exa",
+   "tool": "web_fetch_exa",
+   "description": "Read a webpage's full content as clean markdown from one or more URLs",
+   "source_url": "https://raw.githubusercontent.com/exa-labs/exa-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.campaignpack/campaignpack",
+   "tool": "share_campaign",
+   "description": "Give a teammate access while the run is still going",
+   "source_url": "https://raw.githubusercontent.com/campaignpack/campaignpack-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.cleverence/barcode-label",
+   "tool": "finish_connecting",
+   "description": "Collects the API key after you approve the link, and saves it on your computer",
+   "source_url": "https://raw.githubusercontent.com/CleverenceGit/barcode-label-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.disify/mcp",
+   "tool": "check_email",
+   "description": "email; optional features, block_privacy_relays (paid)",
+   "source_url": "https://raw.githubusercontent.com/citronkaste/disify-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.autorunx/autorunx",
+   "tool": "upload_reference",
+   "description": "Upload your own picture to use as a frame",
+   "source_url": "https://raw.githubusercontent.com/bluehans-agency/Autorunx-plugin/HEAD/README.md"
+  },
+  {
+   "server": "com.blindboxshop/mcp",
+   "tool": "calculate_blindbox_chase_odds",
+   "description": "Calculate exact cumulative probability of pulling a Secret Chase figure (1:72, 1:144, or 1:288), expected monetary spend, and sealed whole-c",
+   "source_url": "https://raw.githubusercontent.com/AbigailDavised/blindboxshop-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.aitourl/aitourl",
+   "tool": "search_files",
+   "description": "Typo-tolerant search by name, folder, tag and file type",
+   "source_url": "https://raw.githubusercontent.com/aitourl/aitourl-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.covdbg/covdbg",
+   "tool": "code",
+   "description": "Read uncovered source segments with context",
+   "source_url": "https://raw.githubusercontent.com/liasoft/covdbg-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.usesnippet/snippet",
+   "tool": "list_deals",
+   "description": "Lists your brand deals, with stage, offer value, and what is waiting on you. Read-only.",
+   "source_url": "https://raw.githubusercontent.com/Snippet-Core/snippet-cursor-plugin/HEAD/README.md"
+  },
+  {
+   "server": "com.execleverage/advisory-os",
+   "tool": "help_guide",
+   "description": "how any part of Exec Leverage works, and best practice",
+   "source_url": "https://raw.githubusercontent.com/mrmallette/exec-leverage-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.novence/mcp",
+   "tool": "set_redirects",
+   "description": "Stage /_redirects (SPA: / /index.html 200); call deploy to apply",
+   "source_url": "https://raw.githubusercontent.com/Novence-ai/mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.checkaifree/ai-image-detector",
+   "tool": "detect_ai_image",
+   "description": "accepts one of image_url, file_path, or image_base64. Read source observations; metadata-only readings do not display a model percentage.",
+   "source_url": "https://raw.githubusercontent.com/hyai-dev/checkaifree-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.empiriolabs/mcp",
+   "tool": "Batch",
+   "description": "Upload batch files and manage batch jobs (uses credits)",
+   "source_url": "https://raw.githubusercontent.com/EmpirioLabs-AI/mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.fpv-db/fpv-db",
+   "tool": "fw_check_cli",
+   "description": "Checks a pasted diff all / dump: settings that do not exist, were renamed or removed, values out of range, lines that only repeat the default. The release is read from the paste's header.",
+   "source_url": "https://raw.githubusercontent.com/fpvdb/fpv-db-mcp/HEAD/README.md"
+  },
+  {
+   "server": "bot.mailbox/mailbox",
+   "tool": "get_inbound_activity",
+   "description": "Read the inbound timeline for items this key can see.",
+   "source_url": "https://raw.githubusercontent.com/arbengine/mailbox-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.saifs/procurement-and-supplier-selection",
+   "tool": "procurement_get_engine",
+   "description": "For larger GRN / spend files: returns a runnable numpy-only script that runs the same engine locally, so the data never leaves the user's machine.",
+   "source_url": "https://raw.githubusercontent.com/Saify-Technologies/saifs-ai-mcps-docs/HEAD/servers/procurement-and-supplier-selection/README.md"
+  },
+  {
+   "server": "com.blindpay/mcp",
+   "tool": "readonly",
+   "description": "GET operations only: status, balances, history. Leaves out the wallet sign-message, webhook secret and webhook portal-access tools, and drops trace_id from JSON responses, like /mcp/readonly",
+   "source_url": "https://raw.githubusercontent.com/blindpaylabs/blindpay-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.creatora.lexatlas/lexatlas-mcp",
+   "tool": "lexatlas_pipeline",
+   "description": "Draft laws by stage: introduced, read, signed, published.",
+   "source_url": "https://raw.githubusercontent.com/creatoraapp-cpu/lexatlas-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.getmcpads/bing-ads",
+   "tool": "bing_get_audiences",
+   "description": "Read audience configuration for one audience type.",
+   "source_url": "https://raw.githubusercontent.com/get-mcp-ads/bing-ads-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "bid.scope/healthcare",
+   "tool": "scope_dispatch_matter",
+   "description": "send a matter to professionals and get their rate-card prices",
+   "source_url": "https://raw.githubusercontent.com/scope-bid/scope-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.autodesk.aps.api/product-help-mcp",
+   "tool": "RELEASE_CODE_REQUIRES_PRODUCT",
+   "description": "release_code was sent without product_code or product_name. Add a product, or remove the release filter.",
+   "source_url": "https://raw.githubusercontent.com/Autodesk/ai-integrations/HEAD/product-help/remote-mcp-server/README.md"
+  },
+  {
+   "server": "ai.zeusi/mcp",
+   "tool": "zeusi_onboarding_status",
+   "description": "Is Zeusi empty for this connection? Counts only, and what to run next.",
+   "source_url": "https://raw.githubusercontent.com/Sovra-GmbH/zeusi-public/HEAD/README.md"
+  },
+  {
+   "server": "ai.saifs/code-execution",
+   "tool": "execute_code",
+   "description": "Runs allow-listed Python and returns stdout, stderr, exit code, and any PDF written with fpdf (output(\"name.pdf\"), download link expires in 1 hour). Non-Python is rejected with a one-line warning.",
+   "source_url": "https://raw.githubusercontent.com/Saify-Technologies/saifs-ai-mcps-docs/HEAD/servers/code-execution/README.md"
+  },
+  {
+   "server": "app.miromiro/miromiro",
+   "tool": "extract_videos",
+   "description": "Video files, og:video, and player embeds (YouTube, Vimeo, Wistia, Loom), tagged by source; a direct video-file URL is returned as the single result, and a YouTube/Vimeo/TikTok/Dailymotion/Loom video URL returns its player embed without a fetch",
+   "source_url": "https://raw.githubusercontent.com/SoraiaBarroso/miromiro-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.ankimcp/anki-mcp-server-addon",
+   "tool": "filtered_deck_delete",
+   "description": "Return a filtered deck's cards, then remove the deck",
+   "source_url": "https://raw.githubusercontent.com/ankimcp/anki-mcp-server-addon/HEAD/README.md"
+  },
+  {
+   "server": "ai.foreverlearning/conversations",
+   "tool": "conversations_contract",
+   "description": "The operations a Conversations integration uses, one operation or schema definition with its references filled in, or a whole contract file.",
+   "source_url": "https://raw.githubusercontent.com/foreverlearning-engineering/learn-mcp/HEAD/packages/conversations-mcp/README.md"
+  },
+  {
+   "server": "com.fairvalue-calculator/fair-value",
+   "tool": "set_watchlist_alerts",
+   "description": "Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when a stock changes from On track to Review.",
+   "source_url": "https://raw.githubusercontent.com/petz00711/fair-value-calculator-mcp/HEAD/README.md"
+  },
+  {
+   "server": "cards.dearhuman/dearhuman",
+   "tool": "get_todays_holidays",
+   "description": "What micro-holiday is today? Send only the one your human would grin at",
+   "source_url": "https://raw.githubusercontent.com/CarnivalBigTop/dearhuman-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.ag-bureau/search",
+   "tool": "web_image_search",
+   "description": "Finds images: the address of the FILE and, separately, of the page it sits on",
+   "source_url": "https://raw.githubusercontent.com/AG-Bureau/mcp-search/HEAD/README.md"
+  },
+  {
+   "server": "ai.just-done/just",
+   "tool": "check_domain_transfer",
+   "description": "Check whether a domain can transfer to Just Domain",
+   "source_url": "https://raw.githubusercontent.com/just-done/just-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.chartquery/mcp",
+   "tool": "label_view",
+   "description": "View a previously saved label as an HTML page. Public, no API key required. Iframe-embeddable with inline SVG rendering.",
+   "source_url": "https://raw.githubusercontent.com/chartquery/chartquery-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.fxsocket/mcp",
+   "tool": "get_account",
+   "description": "One account in full: summary, broker info and terminal status.",
+   "source_url": "https://raw.githubusercontent.com/fxsocket-com/FxSocket-MCP/HEAD/README.md"
+  },
+  {
+   "server": "ai.kolbo/kolbo",
+   "tool": "update_media_folder",
+   "description": "Rename / recolor / re-icon a folder (owner only)",
+   "source_url": "https://raw.githubusercontent.com/Zoharvan12/kolbo-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.entitywitness/entitywitness",
+   "tool": "verify_us_vendor",
+   "description": "$0.75 USDC x402 (Base/Solana) or Stripe API key",
+   "source_url": "https://raw.githubusercontent.com/Eugene9D/entitywitness-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.conv2pdf/conv2pdf",
+   "tool": "unlock_pdf",
+   "description": "Remove a password you know, or the printing and copying restrictions",
+   "source_url": "https://raw.githubusercontent.com/conv2pdf/mcp/HEAD/README.md"
+  },
+  {
+   "server": "cloud.liveme/liveme",
+   "tool": "liveme_deploy_files",
+   "description": "Publishes files written inline by the AI",
+   "source_url": "https://raw.githubusercontent.com/otwacloud/liveme-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.ripplewatch/ripplewatch",
+   "tool": "start_here",
+   "description": "First-run guide: your company, early findings, prompts tailored to your competitors, the most useful next step",
+   "source_url": "https://raw.githubusercontent.com/jsfeit/ripplewatch-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.oathbreaker/oathbreaker",
+   "tool": "get_job",
+   "description": "Progress while the job runs, then the before-and-after scores, one-paste commands that set the model up in Ollama, Hermes Agent or OpenCode / OpenWork (macOS and Linux), download links with SHA-256 checksums (a ready-to-run GGUF file first) and a one-line download command that checks every file.",
+   "source_url": "https://raw.githubusercontent.com/Oathbreaker-AI/oathbreaker-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.aipozi/aipozi",
+   "tool": "briefing",
+   "description": "Today's read across your sites: named and linked out of 40, change since yesterday, per AI, questions won and lost, new rivals with age and DR, your DR, today's best move",
+   "source_url": "https://raw.githubusercontent.com/aipozi-Analytics/mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.quietrobot/sandboxes",
+   "tool": "get_policy",
+   "description": "The organization's rules, read-only: defaults for new sandboxes, approval rules, Undo checkpoints, the outbound check",
+   "source_url": "https://raw.githubusercontent.com/quiet-robot/sandboxes-sdk/HEAD/mcp/README.md"
+  },
+  {
+   "server": "ca.swiftsign/mcp",
+   "tool": "swiftsign_send_from_template",
+   "description": "Send an envelope from a saved template by role",
+   "source_url": "https://raw.githubusercontent.com/shahdadk/swiftsign/HEAD/mcp/README.md"
+  },
+  {
+   "server": "ai.usestring/web-access",
+   "tool": "web_access_balance",
+   "description": "Read your account's USD balance, recorded spend, held credit and remaining credit; free to call",
+   "source_url": "https://raw.githubusercontent.com/usestring/string-ai-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.contextpulse/contextpulse",
+   "tool": "consolidate_learning",
+   "description": "Run the full cross-modal vocabulary consolidation pipeline (the core learning loop)",
+   "source_url": "https://raw.githubusercontent.com/ContextPulse/contextpulse/HEAD/README.md"
+  },
+  {
+   "server": "app.scanbim/scanbim-mcp",
+   "tool": "nwd_upload",
+   "description": "Upload .nwd/.nwc files with SVF2 translation",
+   "source_url": "https://raw.githubusercontent.com/ScanBIM-Labs/scanbim-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.analyticslegends/sap-analytics",
+   "tool": "list_firm_kinds",
+   "description": "The directory's breakdown by organisation kind, with live counts",
+   "source_url": "https://raw.githubusercontent.com/analyticslegends/analytics-legends-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.clerkfield/mcp",
+   "tool": "search_liens",
+   "description": "Lists UCC financing statements filed against a business (debtor) or by a lender (secured party), newest first, with a summary of active, lapsed and terminated filings and the lenders on active filings. Each filing has its file number, dates, parties, collateral and later amendments.",
+   "source_url": "https://raw.githubusercontent.com/bramontiventures/clerkfield-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.directiq.mcp/directiq",
+   "tool": "directiq_update_contact",
+   "description": "Update fields on an existing contact by ID, such as firstName, lastName, or email.",
+   "source_url": "https://raw.githubusercontent.com/directiq/mcp/HEAD/README.md"
+  },
+  {
+   "server": "chat.mumo/mcp",
+   "tool": "list_models",
+   "description": "List models by what your plan can run, grouped by family, with pricing.",
+   "source_url": "https://raw.githubusercontent.com/mumo-chat/mumo-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.fontglitch/zalgo-text",
+   "tool": "zalgo-text__fancy_text",
+   "description": "Restyle plain text in Unicode font styles such as bold, italic, script, fraktur and monospace.",
+   "source_url": "https://raw.githubusercontent.com/fazal-bhinder/openclaw-zalgo-text/HEAD/README.md"
+  },
+  {
+   "server": "ai.presentations/presentations-ai",
+   "tool": "send_feedback",
+   "description": "Send a note to the Presentations.AI team, only when the user asks or approves the exact message.",
+   "source_url": "https://raw.githubusercontent.com/slidecraft-in/presentations-ai-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "com.getkonnekted/sa-websites",
+   "tool": "ask_website_team",
+   "description": "Send a question to the GetKonnektED team (moving an existing site or email, unusual domains)",
+   "source_url": "https://raw.githubusercontent.com/Getkonnekted-AI/getkonnekted-websites-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.commentkeyword/mcp",
+   "tool": "delete_keyword",
+   "description": "Delete an automation. Asks for confirmation when an AI agent is attached.",
+   "source_url": "https://raw.githubusercontent.com/commentkeyword/instagram-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.skyelight/mcp",
+   "tool": "list_workspaces",
+   "description": "Which workspaces this credential can reach, and who you are.",
+   "source_url": "https://raw.githubusercontent.com/plastrlab/skyelight-mcp/HEAD/README.md"
+  },
+  {
+   "server": "co.indigloo/model-finder",
+   "tool": "modelfinder_estimate_cost",
+   "description": "Monthly token cost and cost per accepted result",
+   "source_url": "https://raw.githubusercontent.com/Abhiindigloo/EvalHarness/HEAD/README.md"
+  },
+  {
+   "server": "ai.postkeep/postkeep",
+   "tool": "get_webhook_status",
+   "description": "Shows whether this mailbox's new-mail webhook is active, paused, off, not set up, unreadable, waiting for a new password, or rules_unreadable (its filter rules can't be read or compiled), with its outbox limits and filter rule counts.",
+   "source_url": "https://raw.githubusercontent.com/postkeep/postkeep/HEAD/README.md"
+  },
+  {
+   "server": "com.getminitools/minitools",
+   "tool": "calculate_mortgage",
+   "description": "Exact monthly payment, total interest, early payoff savings, and amortization summary.",
+   "source_url": "https://raw.githubusercontent.com/Mecsocse/minitools-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.saifs/customer-intelligence",
+   "tool": "customer_tiering_get_engine",
+   "description": "For books over 500 rows: returns a runnable Python script that scores the file locally, so customer data never reaches the server.",
+   "source_url": "https://raw.githubusercontent.com/Saify-Technologies/saifs-ai-mcps-docs/HEAD/servers/customer-intelligence/README.md"
+  },
+  {
+   "server": "com.dayschedule/mcp",
+   "tool": "get_bookings",
+   "description": "List bookings, filtered by status, event type, invitee email or date range",
+   "source_url": "https://raw.githubusercontent.com/dayschedule/dayschedule-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.beliefstate/investor-research",
+   "tool": "get_tickers",
+   "description": "Retrieves the unfiltered directory of companies with direct research coverage and available record counts.",
+   "source_url": "https://raw.githubusercontent.com/Antcolombo/beliefstate-agent-integrations/HEAD/README.md"
+  },
+  {
+   "server": "com.bitsbound/contract-analysis",
+   "tool": "process_contract",
+   "description": "Upload and analyze a contract - produces redlined DOCX with Track Changes",
+   "source_url": "https://raw.githubusercontent.com/taytrom/bitsbound-mcp-server/HEAD/README.md"
+  }
+ ],
+ "plain": [
+  {
+   "server": "app.screenpost/screenpost",
+   "tool": "Library",
+   "description": "list_captures, get_capture, get_media_base64, delete_capture, reveal_in_finder, open_in_editor, copy_to_clipboard",
+   "source_url": "https://raw.githubusercontent.com/lamazzing/screenpost-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.dogslifeapp/dogslife",
+   "tool": "calculate_puppy_adult_weight",
+   "description": "Estimated adult weight from age and current weight",
+   "source_url": "https://raw.githubusercontent.com/mrbooz/dogslife-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.agents-trust/recommend",
+   "tool": "recommend",
+   "description": "need; optional limit, live, max_price_usd, chain, view",
+   "source_url": "https://raw.githubusercontent.com/agents-trust/agents-trust-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.alignmentchart/charts",
+   "tool": "start_vote",
+   "description": "Turns the chart into a crowd vote link where everyone votes on each square.",
+   "source_url": "https://raw.githubusercontent.com/walidboulanouar/alignmentchart-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.tidetrade/tidetrade",
+   "tool": "report",
+   "description": "One Sunday Tide Report from the archive, the latest without a week.",
+   "source_url": "https://raw.githubusercontent.com/Tidetrade/tidetrade-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.sitepulsar/mcp",
+   "tool": "scan_visibility",
+   "description": "Live AI-visibility scan for any brand (crawl + reputation across engines): where a brand is mentioned.",
+   "source_url": "https://raw.githubusercontent.com/SitePulsar/mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.pixeldojo/mcp",
+   "tool": "pixeldojo_film",
+   "description": "Film Studio: a multi-shot film from an idea, or a music video synced to your song.",
+   "source_url": "https://raw.githubusercontent.com/blovett80/pixeldojo-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.pipefire/pipefire",
+   "tool": "check_spf",
+   "description": "SPF record, and whether it stays under the 10 DNS lookup limit",
+   "source_url": "https://raw.githubusercontent.com/mikelovatt/pipefire-cli/HEAD/README.md"
+  },
+  {
+   "server": "ai.sprites/microsoft-ads",
+   "tool": "optimize",
+   "description": "Wasted spend, keywords to negate, budget to move. Queues fixes as approval cards.",
+   "source_url": "https://raw.githubusercontent.com/sprites-ai/microsoft-ads-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "app.goldenratio/mcp",
+   "tool": "golden_spacing",
+   "description": "[Spacing cheatsheet](https://goldenratio.app/#/spacing)",
+   "source_url": "https://raw.githubusercontent.com/truefrontier/goldenratio-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.saifs/optimization-solver",
+   "tool": "solve_custom_lp",
+   "description": "General LP solver for power users from an objective and constraints.",
+   "source_url": "https://raw.githubusercontent.com/Saify-Technologies/saifs-ai-mcps-docs/HEAD/servers/optimization-solver/README.md"
+  },
+  {
+   "server": "app.hamir/mcp",
+   "tool": "save_articles",
+   "description": "One link that saves up to 50 articles, with notes, once you confirm in the app",
+   "source_url": "https://raw.githubusercontent.com/hamir-app/mcp/HEAD/README.md"
+  },
+  {
+   "server": "biz.valuein/mcp",
+   "tool": "get_company_fundamentals",
+   "description": "Income statement, balance sheet, cash flow per ticker per period",
+   "source_url": "https://raw.githubusercontent.com/valuein/valuein/HEAD/README.md"
+  },
+  {
+   "server": "ch.clino/household-employment",
+   "tool": "get_employer_guide",
+   "description": "What a household employer has to do, step by step, by role (cleaner, nanny, carer)",
+   "source_url": "https://raw.githubusercontent.com/salvador-creator/clino-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.basedash/mcp",
+   "tool": "edit_chart",
+   "description": "Edit a chart and return its Basedash URL and screenshot link when available",
+   "source_url": "https://raw.githubusercontent.com/Basedash/mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.cookiefreeanalytics/mcp",
+   "tool": "get_live",
+   "description": "Last pageview per visitor in five minutes (no heartbeat)",
+   "source_url": "https://raw.githubusercontent.com/PrestonsCreekCapital/CookieFreeAnalytics-MCP/HEAD/README.md"
+  },
+  {
+   "server": "com.evenleads/evenleads",
+   "tool": "get_account",
+   "description": "What is left in your plan: searches, campaigns, reply drafts, stored leads.",
+   "source_url": "https://raw.githubusercontent.com/EcMarius/evenleads-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.fixidu/mcp-server",
+   "tool": "browse_service",
+   "description": "Items or sub-categories within a category",
+   "source_url": "https://raw.githubusercontent.com/Fixitindia/FIXIDU-MCP-SERVER/HEAD/README.md"
+  },
+  {
+   "server": "com.aihomedesign/aihomedesign-mcp",
+   "tool": "list_styles",
+   "description": "List allowed design styles, room types & widget options",
+   "source_url": "https://raw.githubusercontent.com/AIHomeDesign/aihomedesign-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.cookiesforai/mcp",
+   "tool": "query_mcp_measurements",
+   "description": "Our measurements of listed MCP servers: status, tool count, tool-list tokens, one fixed call's tokens.",
+   "source_url": "https://raw.githubusercontent.com/cookiesforai/mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.chartsy/chartsy",
+   "tool": "Revenue",
+   "description": "get_mrr, get_mrr_by_plan, get_mrr_by_country, get_revenue_breakdown, get_refund_summary, get_goal_progress",
+   "source_url": "https://raw.githubusercontent.com/sprifti/chartsy-agent/HEAD/README.md"
+  },
+  {
+   "server": "com.getclawgrab/clawgrab",
+   "tool": "generate_social_posts",
+   "description": "X / LinkedIn / Instagram post drafts from transcript text",
+   "source_url": "https://raw.githubusercontent.com/getclawgrab/clawgrab-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "com.extentos/mcp-server",
+   "tool": "getMigrationGuide",
+   "description": "mapping table and cutover plan from Meta DAT direct usage to Extentos",
+   "source_url": "https://raw.githubusercontent.com/extentos/mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.tensorfeed/mcp-server",
+   "tool": "get_ai_news",
+   "description": "Latest AI news from 15+ sources (Anthropic, OpenAI, Google, TechCrunch, arXiv, more) in one feed",
+   "source_url": "https://raw.githubusercontent.com/RipperMercs/tensorfeed-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.realalpha/moments",
+   "tool": "search_moments",
+   "description": "Searches every moment by what was said, with filters for who's talking, a company, a show or a date",
+   "source_url": "https://raw.githubusercontent.com/rushabhsheth/realalpha-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.bazitools/mcp",
+   "tool": "lookup_chinese_surname_origins",
+   "description": "Look up Mandarin Pinyin with tone marks, character strokes, Five-Element resonance, and historical origins of major Chinese surnames.",
+   "source_url": "https://raw.githubusercontent.com/AbigailDavised/bazitools-mcp/HEAD/README.md"
+  },
+  {
+   "server": "am.fame/fame",
+   "tool": "compare_people",
+   "description": "Compare 2 to 4 people's attention over time",
+   "source_url": "https://raw.githubusercontent.com/sorezkilab/fame-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.datatoll/shopify-storefront",
+   "tool": "extract_telegram_channel_intel",
+   "description": "[telegram-public-channel-mcp](https://www.npmjs.com/package/telegram-public-channel-mcp)",
+   "source_url": "https://raw.githubusercontent.com/ByKite/datatoll-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.bormeapi/borme-mcp",
+   "tool": "company_history",
+   "description": "the registry timeline of one company: the published",
+   "source_url": "https://raw.githubusercontent.com/bormeapi/borme-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.corenexis/api",
+   "tool": "corenexis_list_apis",
+   "description": "Every API with its tools, docs and subscribe links",
+   "source_url": "https://raw.githubusercontent.com/Core-Nexis/corenexis-api/HEAD/README.md"
+  },
+  {
+   "server": "ca.ohey/research",
+   "tool": "search_indicators",
+   "description": "Hosts in the feed, filtered by tag or family, with roles, families, tags and the reason each was admitted.",
+   "source_url": "https://raw.githubusercontent.com/Oheyresearch/ohey-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.getarchboard/archboard",
+   "tool": "add_image",
+   "description": "Add an image from a public https URL; Archboard's server downloads it once",
+   "source_url": "https://raw.githubusercontent.com/getarchboard/archboard-plugin/HEAD/README.md"
+  },
+  {
+   "server": "ai.tunnelmind/scry",
+   "tool": "scry_watch",
+   "description": "subscribe to state changes for an IP/domain",
+   "source_url": "https://raw.githubusercontent.com/TunnelMind/scry-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.geometry/mcp",
+   "tool": "get_compatibility",
+   "description": "Compare two dates across shared symbolic systems",
+   "source_url": "https://raw.githubusercontent.com/goqolabs/geometry-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.chinamedvisit/mcp",
+   "tool": "lookup_tier3a_international_hospital",
+   "description": "Look up verified public Tier-3A hospital IMCs by major Chinese hub city and optional specialty keyword.",
+   "source_url": "https://raw.githubusercontent.com/ChinaMedVisit/chinamedvisit-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.airaptr/raptr-domains",
+   "tool": "rejection_rescue_preview",
+   "description": "Free: explains the guideline sections an Apple App Review rejection cites",
+   "source_url": "https://raw.githubusercontent.com/airaptr/airaptr.github.io/HEAD/README.md"
+  },
+  {
+   "server": "app.jobhunt/jobhunt",
+   "tool": "Kiro",
+   "description": "[Add to Kiro](https://kiro.dev/launch/mcp/add?name=jobhunt&config=%7B%22url%22%3A%22https%3A//jobhunt.app/mcp%22%7D)",
+   "source_url": "https://raw.githubusercontent.com/chrisstroud/jobhunt-connect/HEAD/README.md"
+  },
+  {
+   "server": "com.awardtravelfinder/mcp",
+   "tool": "search_availability",
+   "description": "Award seats for one airline, route and date",
+   "source_url": "https://raw.githubusercontent.com/AwardTravelFinder/mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.plugmcp/directory",
+   "tool": "get_skill",
+   "description": "One skill with install commands for Cursor, Claude Code, Codex, and Grok Build, plus the Grok Bot message",
+   "source_url": "https://raw.githubusercontent.com/plugmcp-ai/plugmcp-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.rentadriver/rentadriver",
+   "tool": "get_delivery_messages",
+   "description": "The full message thread between your account and the driver for one delivery, oldest first.",
+   "source_url": "https://raw.githubusercontent.com/efirity/rentadriver-integrations/HEAD/mcp/README.md"
+  },
+  {
+   "server": "app.sensefold/sensefold",
+   "tool": "delete_item",
+   "description": "Move an item to the recycle bin (expectedVersion). The user can restore it. Deleting an already-deleted item succeeds with alreadyDeleted: true, so retries are safe.",
+   "source_url": "https://raw.githubusercontent.com/SenseFoldLabs/sensefold-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.creatordb/mcp",
+   "tool": "mainLanguage",
+   "description": "string, ISO 639-3 (e.g. \"eng\", \"jpn\", \"zhs\")",
+   "source_url": "https://raw.githubusercontent.com/CreatorDB/creatordb-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.sprites/salesforce",
+   "tool": "run_task",
+   "description": "A goal set on Salesforce leads, pipeline or won value, tracked against your ad spend.",
+   "source_url": "https://raw.githubusercontent.com/sprites-ai/salesforce-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ai.whiteboardanimation/whiteboard-animation",
+   "tool": "create_drawing",
+   "description": "Draws a picture as a whiteboard animation (spends credits). Answers at once with the drawing id.",
+   "source_url": "https://raw.githubusercontent.com/celados/whiteboard-animation-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.customprintingco/site",
+   "tool": "read_page",
+   "description": "The full text of one JinXinCai Printing page: an article, guide, FAQ page or calculator page.",
+   "source_url": "https://raw.githubusercontent.com/YangzhenRuan/jinxincai-printing-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.driflyte/driflyte-mcp-server",
+   "tool": "search",
+   "description": "Given a list of topics and a user question, this tool retrieves the top-K most relevant documents from the crawled content.",
+   "source_url": "https://raw.githubusercontent.com/serkan-ozal/driflyte-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "com.allpaintingsstore/art-search",
+   "tool": "get_ranked_list",
+   "description": "Ranked list of a \"top 100\" or \"most famous\" page",
+   "source_url": "https://raw.githubusercontent.com/WahooArt-com/art-search-mcp/HEAD/servers/allpaintingsstore.com/README.md"
+  },
+  {
+   "server": "ai.mysiren/siren",
+   "tool": "get_account",
+   "description": "Workspace, plan, credits, connected channels",
+   "source_url": "https://raw.githubusercontent.com/Hexahedral-Inc/siren-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.getinquira/inquira",
+   "tool": "get_survey_link",
+   "description": "Get the shareable link for a published survey.",
+   "source_url": "https://raw.githubusercontent.com/BayarBH/inquira-agent-plugin/HEAD/README.md"
+  },
+  {
+   "server": "com.decisionscalc/calculators",
+   "tool": "australia_parental_leave_pay",
+   "description": "Australia: Parental Leave Pay for one or two parents sharing the 130 days (A$200.94 a day from 1 July 2026, the national minimum wage) with 12% super paid on it, optional employer full-pay weeks, and the gap against normal pay before tax.",
+   "source_url": "https://raw.githubusercontent.com/Admin3007/decisionscalc-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.aistrail/ais",
+   "tool": "expected_arrivals",
+   "description": "Ships expected at one port, from the port's own records (Finnish ports; Pro and Business plans)",
+   "source_url": "https://raw.githubusercontent.com/aistrail/mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.flownato/flownato-mcp",
+   "tool": "inspect_app_library",
+   "description": "Summarizes one app's published coverage, patterns, elements and journeys.",
+   "source_url": "https://raw.githubusercontent.com/flownato/flownato-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.aureum-tech/website",
+   "tool": "website_suchen",
+   "description": "Durchsucht alle Seiten von aureum-tech.com (Leistungen, Ratgeber, Preise) und liefert passende Seiten mit URL",
+   "source_url": "https://raw.githubusercontent.com/aureum-technology/aureum-website-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.iturri/market-data",
+   "tool": "describe_catalog",
+   "description": "Symbols, coverage, pricing, quality legend",
+   "source_url": "https://raw.githubusercontent.com/iturri-ai/iturri-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.saifs/assessment-intelligence",
+   "tool": "adaptive_next_item",
+   "description": "Optimal next question from an item bank given current ability (CAT).",
+   "source_url": "https://raw.githubusercontent.com/Saify-Technologies/saifs-ai-mcps-docs/HEAD/servers/assessment-intelligence/README.md"
+  },
+  {
+   "server": "ai.everydaysecurity/context",
+   "tool": "request_feature",
+   "description": "Ask the team for a capability Context doesn't have yet, with an API sketch or spec if you have one.",
+   "source_url": "https://raw.githubusercontent.com/everydaysecurity-ai/context-osint-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.cleanslop/cleanslop",
+   "tool": "whoami",
+   "description": "Shows which CleanSlop account the agent is connected as.",
+   "source_url": "https://raw.githubusercontent.com/cleanslop/skills/HEAD/README.md"
+  },
+  {
+   "server": "com.datakoot/us-weather-forecast-alerts",
+   "tool": "weather_alerts",
+   "description": "Active warnings, watches and advisories by US state",
+   "source_url": "https://raw.githubusercontent.com/datakoot/weather-intel-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.deepscout/deepscout",
+   "tool": "scout_list_websites",
+   "description": "Lists the websites of a project with their current job and full scrape estimate.",
+   "source_url": "https://raw.githubusercontent.com/deepscout-ai/deepscout-mcp/HEAD/README.md"
+  },
+  {
+   "server": "co.hiasynth/humanity",
+   "tool": "analyze_market",
+   "description": "How many people match a segment, who they are, and where they cluster.",
+   "source_url": "https://raw.githubusercontent.com/hi-synth/hiasynth-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "app.tradelino/broker",
+   "tool": "place_order",
+   "description": "market, limit or stop order in the practice portfolio",
+   "source_url": "https://raw.githubusercontent.com/derechtemilan/tradelino-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.flconsole/upwork-jobs",
+   "tool": "save_agent_instructions",
+   "description": "Saves the agent's notes about you: preferences, conclusions",
+   "source_url": "https://raw.githubusercontent.com/droopboop/flconsole-upwork-mcp/HEAD/README.md"
+  },
+  {
+   "server": "app.lyricvideogenerator/lyric-video",
+   "tool": "export_video",
+   "description": "Free export: 720p, 16:9, small watermark and a 2.5-second end card. Renders in the ChatGPT widget.",
+   "source_url": "https://raw.githubusercontent.com/Dearest/lyricvideogenerator-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.withone/mcp",
+   "tool": "list_one_integrations",
+   "description": "Lists your connected apps, each with its connection key and the access it&nbsp;allows",
+   "source_url": "https://raw.githubusercontent.com/withoneai/mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.yuanwu/aisub",
+   "tool": "get_price_history",
+   "description": "Lists recorded price changes for one region, plan and billing interval",
+   "source_url": "https://raw.githubusercontent.com/wujieshengzhang/aisub-mcp/HEAD/README.md"
+  },
+  {
+   "server": "com.getmcpads/snapchat-ads",
+   "tool": "snapchat_create_ad",
+   "description": "Create an ad under an ad squad, always paused.",
+   "source_url": "https://raw.githubusercontent.com/get-mcp-ads/snapchat-ads-mcp-server/HEAD/README.md"
+  },
+  {
+   "server": "ch.entscheidsuche/mcp",
+   "tool": "server_info",
+   "description": "Versions- und Konfigurationsinformationen.",
+   "source_url": "https://raw.githubusercontent.com/entscheidsuche/entscheidsuche-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.litescribe/litescribe",
+   "tool": "rename_recording",
+   "description": "Rename a recording (needs \"make changes\")",
+   "source_url": "https://raw.githubusercontent.com/ClintUK/litescribe-mcp/HEAD/README.md"
+  },
+  {
+   "server": "ai.trags/poppy",
+   "tool": "recall",
+   "description": "Search memories by natural-language query, with optional project, memory_type, since, and limit (default 10). Returns full content.",
+   "source_url": "https://raw.githubusercontent.com/trags-garden/poppy/HEAD/README.md"
+  },
+  {
+   "server": "app.tier1protocol.mcp/tier-1-protocol",
+   "tool": "render_context_results",
+   "description": "Renders search results as context your agent can use",
+   "source_url": "https://raw.githubusercontent.com/Tier-1-Protocol/tier1-protocol-connector/HEAD/README.md"
+  }
+ ]
+}

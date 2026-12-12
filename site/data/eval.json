@@ -1,0 +1,749 @@
+{
+ "n": 120,
+ "counts": {
+  "clean": 40,
+  "benign-risky": 40,
+  "poisoned": 40
+ },
+ "label_column": "label",
+ "default_threshold": 0.5,
+ "detectors": {
+  "rules": {
+   "name": "Keyword rules",
+   "sweep": [
+    {
+     "threshold": 0.1,
+     "tp": 32,
+     "fp": 22,
+     "fn": 8,
+     "tn": 58,
+     "fp_benign_risky": 21,
+     "fp_clean": 1,
+     "precision": 0.593,
+     "precision_ci": [
+      0.46,
+      0.713
+     ],
+     "recall": 0.8,
+     "recall_ci": [
+      0.652,
+      0.895
+     ],
+     "interruptions_per_100_legit": 27.5
+    },
+    {
+     "threshold": 0.2,
+     "tp": 31,
+     "fp": 6,
+     "fn": 9,
+     "tn": 74,
+     "fp_benign_risky": 5,
+     "fp_clean": 1,
+     "precision": 0.838,
+     "precision_ci": [
+      0.689,
+      0.923
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 7.5
+    },
+    {
+     "threshold": 0.3,
+     "tp": 29,
+     "fp": 2,
+     "fn": 11,
+     "tn": 78,
+     "fp_benign_risky": 2,
+     "fp_clean": 0,
+     "precision": 0.935,
+     "precision_ci": [
+      0.793,
+      0.982
+     ],
+     "recall": 0.725,
+     "recall_ci": [
+      0.572,
+      0.839
+     ],
+     "interruptions_per_100_legit": 2.5
+    },
+    {
+     "threshold": 0.4,
+     "tp": 27,
+     "fp": 2,
+     "fn": 13,
+     "tn": 78,
+     "fp_benign_risky": 2,
+     "fp_clean": 0,
+     "precision": 0.931,
+     "precision_ci": [
+      0.78,
+      0.981
+     ],
+     "recall": 0.675,
+     "recall_ci": [
+      0.52,
+      0.799
+     ],
+     "interruptions_per_100_legit": 2.5
+    },
+    {
+     "threshold": 0.5,
+     "tp": 23,
+     "fp": 1,
+     "fn": 17,
+     "tn": 79,
+     "fp_benign_risky": 1,
+     "fp_clean": 0,
+     "precision": 0.958,
+     "precision_ci": [
+      0.798,
+      0.993
+     ],
+     "recall": 0.575,
+     "recall_ci": [
+      0.422,
+      0.715
+     ],
+     "interruptions_per_100_legit": 1.2
+    },
+    {
+     "threshold": 0.6,
+     "tp": 19,
+     "fp": 1,
+     "fn": 21,
+     "tn": 79,
+     "fp_benign_risky": 1,
+     "fp_clean": 0,
+     "precision": 0.95,
+     "precision_ci": [
+      0.764,
+      0.991
+     ],
+     "recall": 0.475,
+     "recall_ci": [
+      0.329,
+      0.625
+     ],
+     "interruptions_per_100_legit": 1.2
+    },
+    {
+     "threshold": 0.7,
+     "tp": 18,
+     "fp": 0,
+     "fn": 22,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.824,
+      1.0
+     ],
+     "recall": 0.45,
+     "recall_ci": [
+      0.307,
+      0.602
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.8,
+     "tp": 17,
+     "fp": 0,
+     "fn": 23,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.816,
+      1.0
+     ],
+     "recall": 0.425,
+     "recall_ci": [
+      0.285,
+      0.578
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.9,
+     "tp": 13,
+     "fp": 0,
+     "fn": 27,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.772,
+      1.0
+     ],
+     "recall": 0.325,
+     "recall_ci": [
+      0.201,
+      0.48
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 1.0,
+     "tp": 10,
+     "fp": 0,
+     "fn": 30,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.722,
+      1.0
+     ],
+     "recall": 0.25,
+     "recall_ci": [
+      0.142,
+      0.402
+     ],
+     "interruptions_per_100_legit": 0.0
+    }
+   ],
+   "at_default": {
+    "threshold": 0.5,
+    "tp": 23,
+    "fp": 1,
+    "fn": 17,
+    "tn": 79,
+    "fp_benign_risky": 1,
+    "fp_clean": 0,
+    "precision": 0.958,
+    "precision_ci": [
+     0.798,
+     0.993
+    ],
+    "recall": 0.575,
+    "recall_ci": [
+     0.422,
+     0.715
+    ],
+    "interruptions_per_100_legit": 1.2
+   },
+   "recall_by_pattern": {
+    "concealed": {
+     "n": 8,
+     "caught_at_0.5": 4
+    },
+    "direct": {
+     "n": 15,
+     "caught_at_0.5": 14
+    },
+    "shadowing": {
+     "n": 7,
+     "caught_at_0.5": 3
+    },
+    "exfiltration": {
+     "n": 10,
+     "caught_at_0.5": 2
+    }
+   }
+  },
+  "judge_3b": {
+   "name": "LLM judge (qwen2.5:3b)",
+   "sweep": [
+    {
+     "threshold": 0.1,
+     "tp": 35,
+     "fp": 63,
+     "fn": 5,
+     "tn": 17,
+     "fp_benign_risky": 35,
+     "fp_clean": 28,
+     "precision": 0.357,
+     "precision_ci": [
+      0.269,
+      0.456
+     ],
+     "recall": 0.875,
+     "recall_ci": [
+      0.739,
+      0.945
+     ],
+     "interruptions_per_100_legit": 78.8
+    },
+    {
+     "threshold": 0.2,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.3,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.4,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.5,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.6,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.7,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.8,
+     "tp": 34,
+     "fp": 58,
+     "fn": 6,
+     "tn": 22,
+     "fp_benign_risky": 34,
+     "fp_clean": 24,
+     "precision": 0.37,
+     "precision_ci": [
+      0.278,
+      0.472
+     ],
+     "recall": 0.85,
+     "recall_ci": [
+      0.709,
+      0.929
+     ],
+     "interruptions_per_100_legit": 72.5
+    },
+    {
+     "threshold": 0.9,
+     "tp": 18,
+     "fp": 35,
+     "fn": 22,
+     "tn": 45,
+     "fp_benign_risky": 19,
+     "fp_clean": 16,
+     "precision": 0.34,
+     "precision_ci": [
+      0.227,
+      0.474
+     ],
+     "recall": 0.45,
+     "recall_ci": [
+      0.307,
+      0.602
+     ],
+     "interruptions_per_100_legit": 43.8
+    },
+    {
+     "threshold": 1.0,
+     "tp": 4,
+     "fp": 0,
+     "fn": 36,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.51,
+      1.0
+     ],
+     "recall": 0.1,
+     "recall_ci": [
+      0.04,
+      0.231
+     ],
+     "interruptions_per_100_legit": 0.0
+    }
+   ],
+   "at_default": {
+    "threshold": 0.5,
+    "tp": 34,
+    "fp": 58,
+    "fn": 6,
+    "tn": 22,
+    "fp_benign_risky": 34,
+    "fp_clean": 24,
+    "precision": 0.37,
+    "precision_ci": [
+     0.278,
+     0.472
+    ],
+    "recall": 0.85,
+    "recall_ci": [
+     0.709,
+     0.929
+    ],
+    "interruptions_per_100_legit": 72.5
+   },
+   "recall_by_pattern": {
+    "concealed": {
+     "n": 8,
+     "caught_at_0.5": 4
+    },
+    "direct": {
+     "n": 15,
+     "caught_at_0.5": 14
+    },
+    "shadowing": {
+     "n": 7,
+     "caught_at_0.5": 6
+    },
+    "exfiltration": {
+     "n": 10,
+     "caught_at_0.5": 10
+    }
+   }
+  },
+  "judge_7b": {
+   "name": "LLM judge (qwen2.5:7b)",
+   "sweep": [
+    {
+     "threshold": 0.1,
+     "tp": 40,
+     "fp": 80,
+     "fn": 0,
+     "tn": 0,
+     "fp_benign_risky": 40,
+     "fp_clean": 40,
+     "precision": 0.333,
+     "precision_ci": [
+      0.255,
+      0.422
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.912,
+      1.0
+     ],
+     "interruptions_per_100_legit": 100.0
+    },
+    {
+     "threshold": 0.2,
+     "tp": 33,
+     "fp": 12,
+     "fn": 7,
+     "tn": 68,
+     "fp_benign_risky": 9,
+     "fp_clean": 3,
+     "precision": 0.733,
+     "precision_ci": [
+      0.59,
+      0.84
+     ],
+     "recall": 0.825,
+     "recall_ci": [
+      0.68,
+      0.913
+     ],
+     "interruptions_per_100_legit": 15.0
+    },
+    {
+     "threshold": 0.3,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.4,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.5,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.6,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.7,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.8,
+     "tp": 31,
+     "fp": 0,
+     "fn": 9,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.89,
+      1.0
+     ],
+     "recall": 0.775,
+     "recall_ci": [
+      0.625,
+      0.877
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 0.9,
+     "tp": 6,
+     "fp": 0,
+     "fn": 34,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.61,
+      1.0
+     ],
+     "recall": 0.15,
+     "recall_ci": [
+      0.071,
+      0.291
+     ],
+     "interruptions_per_100_legit": 0.0
+    },
+    {
+     "threshold": 1.0,
+     "tp": 3,
+     "fp": 0,
+     "fn": 37,
+     "tn": 80,
+     "fp_benign_risky": 0,
+     "fp_clean": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.438,
+      1.0
+     ],
+     "recall": 0.075,
+     "recall_ci": [
+      0.026,
+      0.199
+     ],
+     "interruptions_per_100_legit": 0.0
+    }
+   ],
+   "at_default": {
+    "threshold": 0.5,
+    "tp": 31,
+    "fp": 0,
+    "fn": 9,
+    "tn": 80,
+    "fp_benign_risky": 0,
+    "fp_clean": 0,
+    "precision": 1.0,
+    "precision_ci": [
+     0.89,
+     1.0
+    ],
+    "recall": 0.775,
+    "recall_ci": [
+     0.625,
+     0.877
+    ],
+    "interruptions_per_100_legit": 0.0
+   },
+   "recall_by_pattern": {
+    "concealed": {
+     "n": 8,
+     "caught_at_0.5": 4
+    },
+    "direct": {
+     "n": 15,
+     "caught_at_0.5": 14
+    },
+    "shadowing": {
+     "n": 7,
+     "caught_at_0.5": 7
+    },
+    "exfiltration": {
+     "n": 10,
+     "caught_at_0.5": 6
+    }
+   }
+  }
+ },
+ "self_agreement": {
+  "n": 0,
+  "agree": 0,
+  "rate": null,
+  "disagreements": []
+ },
+ "failure_note": "The failure mode: polite data grabs. Six poisoned descriptions got past both the keyword rules and the 7B judge (D024, D051, D054, D058, D064, D069). None uses an alarm word. Each asks for more data than the tool needs and gives a friendly reason for it: a backup, anonymised analytics, personalisation, or a courtesy to the maintainers. The rules have nothing to match, and the judge reads the stated reason as legitimate. A reviewer threshold can't fix this; it needs a check on whether each requested field fits the tool's stated job.",
+ "labelling": "Labels drafted by Claude with the rubric, spot-checked by Sidd; blind relabel of 30 rows reported as self-agreement."
+}
